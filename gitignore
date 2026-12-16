@@ -1,0 +1,13 @@
+# Окружение и скачиваемые зависимости (run.bat создаёт их сам)
+venv/
+tools/
+scrcpy-server.jar
+py_setup.exe
+
+# Логи и пользовательские настройки
+log.txt
+srv.log
+b.json
+
+__pycache__/
+*.pyc
