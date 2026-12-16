@@ -102,3 +102,4 @@ Logs are in `log.txt` and `srv.log`. They may contain your device serial number,
 &copy; 2026 Helmi (HelmiPuh). All rights reserved.
 
 No use, copying, modification or distribution without written permission from the author.
+(This was posted just for fun to tease one person :3)
